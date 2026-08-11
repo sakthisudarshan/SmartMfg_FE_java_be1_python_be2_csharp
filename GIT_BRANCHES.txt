@@ -1,0 +1,19 @@
+Default Baseline Branch: FE_java21_BE1_python312_BE2_csharp8
+Total Version Branches: 600
+
+Sample Version Branches:
+ - FE_java8_BE1_python26_BE2_csharpnet45
+ - FE_java8_BE1_python26_BE2_csharpnet472
+ - FE_java8_BE1_python26_BE2_csharpnet48
+ - FE_java8_BE1_python26_BE2_csharpnet60
+ - FE_java8_BE1_python26_BE2_csharpnet70
+ - FE_java8_BE1_python26_BE2_csharpnet80
+ - FE_java8_BE1_python26_BE2_csharpnet90
+ - FE_java8_BE1_python26_BE2_csharpnet100
+ - FE_java8_BE1_python27_BE2_csharpnet45
+ - FE_java8_BE1_python27_BE2_csharpnet472
+ - FE_java8_BE1_python27_BE2_csharpnet48
+ - FE_java8_BE1_python27_BE2_csharpnet60
+ - FE_java8_BE1_python27_BE2_csharpnet70
+ - FE_java8_BE1_python27_BE2_csharpnet80
+ - FE_java8_BE1_python27_BE2_csharpnet90

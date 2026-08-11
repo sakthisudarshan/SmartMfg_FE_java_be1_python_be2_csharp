@@ -1,0 +1,2 @@
+Real-World Domain Architecture (Smart Manufacturing & Industrial IoT Predictive Maintenance System):
+  backend1_python + backend2_csharp -> frontend_java
